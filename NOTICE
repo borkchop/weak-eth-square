@@ -1,0 +1,23 @@
+weak-eth-square
+Copyright (c) 2026 Daniel M. Borkhus
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It builds on the following third-party work:
+
+* OpenAI. The multitape Weak ETH definitions are from openai/math, commit
+  3344da59991ed94f9ba711217b29c1d760badfa6, file lean/ComparatorChallenges/MultitapeWeakETH.lean,
+  Copyright OpenAI, Apache License 2.0. They are used through the dependency
+  borkchop/weak-eth-bridge-palomar (module WeakETHBridge.Defs), not copied here.
+
+* Anthropic, PBC. The Groundwork / PolyT polynomial-time toolkit is from anthropics/formal-math,
+  commit 487d55985d80f85f6b749248c513ec43eae38336 (eth/), Apache License 2.0. It is used through
+  the vendor/ directory of borkchop/weak-eth-bridge-palomar, not copied here.
+
+* Will Binns, Monteverde. WeakETHSquare/Finitize.lean is ported from wbnns/monteverde, commit
+  3fcade91d0cc8df8b69880511652c6f4fc3900c8, file Monteverde/Function/Finitize.lean,
+  Apache License 2.0, with a general-time corollary added (see that file's header).
+
+* cslib-frontier (Erik Demaine and the cslib-frontier authors), Apache License 2.0, used as a
+  dependency at commit 7e486c648c6c349b477c21d07cbf0c724153eb32. The SH ≡ Weak ETH equivalence
+  (MIT Hardness Group, "ETH is Dead, Long Live SH") is its theorem Cslib.Complexity.SH_iff_WeakETH.

@@ -1,0 +1,17 @@
+name = "WeakETHSquare"
+version = "0.1.0"
+defaultTargets = ["WeakETHSquare"]
+
+[[require]]
+name = "cslib-frontier"
+git = "https://github.com/cslib-community/cslib-frontier"
+rev = "7e486c648c6c349b477c21d07cbf0c724153eb32"
+
+[[require]]
+name = "WeakETHBridge"
+git = "https://github.com/borkchop/weak-eth-bridge-palomar"
+rev = "567d7c599437e538363c1f6de807ca038f203d83"
+
+[[lean_lib]]
+name = "WeakETHSquare"
+roots = ["WeakETHSquare"]
