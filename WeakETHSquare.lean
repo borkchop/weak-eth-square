@@ -53,9 +53,9 @@ import all Batteries.Data.List.Basic
   `Turing.TM2.isComputable_of_eval`, reused in the general-clock bridge.
 * Will Binns: Monteverde's `Finitize.lean` (wbnns/monteverde@3fcade91, Apache-2.0), ported
   below; cf. cslib-frontier issue #7942.
-* sturdy4days: review.
+* sturdy4days: review of the site-to-OpenAI bridge (lefttosolve2/open-math-agents#167973).
 
-To our knowledge this is the first machine-checked statement of this equivalence square.
+To our knowledge this is the first machine-checked proof of this equivalence square.
 -/
 /-!
 # Mathlib stack machines in cslib time, with a general clock

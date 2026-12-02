@@ -43,7 +43,7 @@ lake build
 * Erik Demaine and the cslib-frontier authors; C. Reitwiessner and M. Doty (the loop of
   `Turing.TM2.isComputable_of_eval`).
 * Will Binns: Monteverde's `Finitize.lean` (ported in `WeakETHSquare/Finitize.lean`).
-* sturdy4days: review.
+* sturdy4days: review of the site-to-OpenAI bridge (lefttosolve2/open-math-agents#167973).
 
 To our knowledge this is the first machine-checked proof of this equivalence square.
 
